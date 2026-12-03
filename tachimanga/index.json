@@ -72,8 +72,8 @@
     "pkg": "eu.kanade.tachiyomi.extension.pt.taiyoptbr",
     "apk": "Taiyo-PT-BR-Tachimanga.jar",
     "lang": "pt-BR",
-    "code": 106002,
-    "version": "1.6.2",
+    "code": 106003,
+    "version": "1.6.3",
     "sources": [
       {
         "name": "Taiyō PT-BR",
