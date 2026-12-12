@@ -1,13 +1,13 @@
 {
   "trees": {
-    "mangafire": "22ba7dda83499254fc6be63671ba561e1b9ec954",
-    "mangadex": "3ebaff4f88c55281efb7b73f4f3441b3bf375728",
-    "niadd": "535e125a7df9197fdd321c5f74e8953ebd338b80",
-    "noxmanga": "73c3ab40413eee43626fdccff1aeaeacd4edddb5",
-    "taiyo": "07c182472cef5c8827c4815aa3f449d31926e18d",
+    "mangafire": "b38f6ae36410adb41579012f1e2453953682b5f5",
+    "mangadex": "b06abee27cde422fd6ea149ce7387b301e53f340",
+    "niadd": "464b70acca99cbc85eaa4454b37366cc26c5cc13",
+    "noxmanga": "32fdc1ce3074d87b5e2eb6ffd3990c956b967e1c",
+    "taiyo": "d101925922a4f5fbe04d8454f7529943b1b5f6d0",
     "gradle": "a1a18d5c450f18a7e5e5ad8c682d853a00e3c545",
     "common": "97253ad0d23562405670baedad52b987480b8b8e",
-    "core": "b997504d7d70e2ee6dab0fd77133771e9ee78d2c",
+    "core": "33c626af3d244ac51ae30ae29f93ca5b27c9e84d",
     "compiler": "01fc2ac4764e5d5e3d84b4c4a83d6014d16159f5",
     "i18n": "80590d1fab45d3a90856d93082db81fca7b6475f"
   }
