@@ -21,8 +21,8 @@
     "pkg": "eu.kanade.tachiyomi.extension.all.mangadexptbr",
     "apk": "MangaDex-PT-BR-Tachimanga.jar",
     "lang": "pt-BR",
-    "code": 106007,
-    "version": "1.6.7",
+    "code": 106008,
+    "version": "1.6.8",
     "sources": [
       {
         "name": "MangaDex PT-BR",
@@ -38,8 +38,8 @@
     "pkg": "eu.kanade.tachiyomi.extension.all.niaddptbr",
     "apk": "Niadd-PT-BR-Tachimanga.jar",
     "lang": "pt-BR",
-    "code": 106007,
-    "version": "1.6.7",
+    "code": 106008,
+    "version": "1.6.8",
     "sources": [
       {
         "name": "Niadd PT-BR",
@@ -55,8 +55,8 @@
     "pkg": "eu.kanade.tachiyomi.extension.pt.noxmangaptbr",
     "apk": "NoxManga-PT-BR-Tachimanga.jar",
     "lang": "pt-BR",
-    "code": 106057,
-    "version": "1.6.57",
+    "code": 106058,
+    "version": "1.6.58",
     "sources": [
       {
         "name": "NoxManga PT-BR",
@@ -72,8 +72,8 @@
     "pkg": "eu.kanade.tachiyomi.extension.pt.taiyoptbr",
     "apk": "Taiyo-PT-BR-Tachimanga.jar",
     "lang": "pt-BR",
-    "code": 106003,
-    "version": "1.6.3",
+    "code": 106004,
+    "version": "1.6.4",
     "sources": [
       {
         "name": "Taiyō PT-BR",
