@@ -1,13 +1,13 @@
 {
   "trees": {
-    "mangafire": "f9d0f34c8e8e7c4e320b8a769ce78e35fcd7d977",
+    "mangafire": "e6cc79ca25a1f6ba9fcdc1937a3ccde21aa5f8c7",
     "mangadex": "c6157d2268d44e3ffecd0b5224aa31506cb16e7a",
     "niadd": "ec3cb75dbeaf982fcc9c4fe5b91c2a9a73961d69",
     "noxmanga": "98d09b4d4fecaea3bbdd72cada4e4bdf43fd946b",
     "taiyo": "f8a747bf7dcc4b003d4a11df87ac1eef2e0681e1",
     "gradle": "ec049888cdf9bddb0df324bc2bc66c9307f19d9e",
     "common": "97253ad0d23562405670baedad52b987480b8b8e",
-    "core": "f8b256e703f384d5ffe08e610e5e683d136720fa",
+    "core": "5ec52ab34911923d3c4f24a55316fbd70480c7dd",
     "compiler": "0e8910f4dcd5dd5809f9a70c7a3836ec9923ea82",
     "i18n": "80590d1fab45d3a90856d93082db81fca7b6475f"
   }
