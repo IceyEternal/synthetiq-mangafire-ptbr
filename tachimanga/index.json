@@ -51,18 +51,18 @@
     ]
   },
   {
-    "name": "Tachiyomi: NoxManga PT-BR",
-    "pkg": "eu.kanade.tachiyomi.extension.pt.noxmangaptbr",
+    "name": "Tachiyomi: WiComix",
+    "pkg": "eu.kanade.tachiyomi.extension.pt.remangas",
     "apk": "NoxManga-PT-BR-Tachimanga.jar",
     "lang": "pt-BR",
-    "code": 106058,
-    "version": "1.6.58",
+    "code": 106059,
+    "version": "1.6.59",
     "sources": [
       {
-        "name": "NoxManga PT-BR",
+        "name": "WiComix",
         "lang": "pt-BR",
         "id": "7462657023971681136",
-        "baseUrl": "https://noxmangas.org",
+        "baseUrl": "https://loobyt.org",
         "versionId": 1
       }
     ]
